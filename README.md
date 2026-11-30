@@ -2,7 +2,9 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/maiyashchauhan?style=social)](https://github.com/maiyashchauhan)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Portfolio Status](https://img.shields.io/badge/Portfolio-Live%20%26%20Updated-brightgreen.svg)]()
+[![Deployment](https://img.shields.io/badge/Vercel-Live%20Website-black?logo=vercel)](https://portfolio-dusky-kappa-h10okchish.vercel.app)
+
+> 🚀 **Live Website:** [portfolio-dusky-kappa-h10okchish.vercel.app](https://portfolio-dusky-kappa-h10okchish.vercel.app)
 
 Welcome to the source repository for my personal developer portfolio website. This portfolio showcases my background as a **Full-Stack & Python Developer**, featuring my flagship projects in AI-driven applications, full-stack systems, and modern web platforms.
 
