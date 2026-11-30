@@ -24,9 +24,14 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="/" title="Yash Chauhan"><img src="assets/profile.webp" alt="Yash Chauhan"></a>
-      <nav>
+    <div class="container nav-container">
+      <a class="brand" href="/index.html" title="Yash Chauhan"><img src="assets/profile.webp" alt="Yash Chauhan"></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
         <a href="/index.html" class="active">Home</a>
         <a href="/projects.html">Projects</a>
         <a href="/about.html">About</a>
@@ -68,52 +73,75 @@
     </section>
 
     <section class="highlight-projects container">
-      <h2>Highlighted Projects</h2>
+      <div class="section-header">
+        <h2>Highlighted Projects</h2>
+      </div>
       <div class="grid">
-        <a class="card" href="https://github.com/maiyashchauhan/gro-hit" target="_blank" rel="noreferrer">
-          <div>
+        <div class="card project-card">
+          <div class="card-top">
+            <span class="card-badge">PWA • Gemini AI</span>
             <h3>Gro-Hit</h3>
-            <p class="card-subtitle">Rural-First PWA & Village Empowerment Platform</p>
-            <p class="card-desc">Full-stack PWA with offline Gemini AI crop disease scanning, live Mandi commodity rates, DBT scheme verification, GramConnect transparency, and emergency SOS.</p>
+            <p class="card-subtitle">Rural-First PWA &amp; Village Empowerment Platform</p>
+            <p class="card-desc">Full-stack Progressive Web App powered by Google Gemini AI for offline crop disease diagnostics, live Mandi commodity rates, DBT scheme verification, GramConnect transparency, and emergency SOS.</p>
           </div>
-          <div class="tags">
-            <span class="tag">PWA / Offline</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Gemini AI</span>
-            <span class="tag">i18n</span>
+          <div class="card-bottom">
+            <div class="tags">
+              <span class="tag">PWA / Offline</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Gemini AI</span>
+              <span class="tag">i18n</span>
+            </div>
+            <div class="card-actions">
+              <a class="btn-card" href="https://github.com/maiyashchauhan/gro-hit" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+              <a class="btn-card primary" href="https://github.com/maiyashchauhan/gro-hit#readme" target="_blank" rel="noreferrer">Project Details ↗</a>
+            </div>
           </div>
-        </a>
+        </div>
 
-        <a class="card" href="https://github.com/maiyashchauhan/SnapDiet" target="_blank" rel="noreferrer">
-          <div>
+        <div class="card project-card">
+          <div class="card-top">
+            <span class="card-badge">Multimodal AI • Health</span>
             <h3>SnapDiet</h3>
             <p class="card-subtitle">Intelligent Multimodal AI Nutrition Companion</p>
-            <p class="card-desc">Multimodal AI nutrition platform using Gemini Vision for photo-based calorie & macro estimation, personalized meal plans, and holistic wellness tracking.</p>
+            <p class="card-desc">Multimodal AI nutrition platform utilizing Gemini Vision for instant food photo calorie &amp; macro estimation, automated meal plans, hydration tracking, and body transformation analytics.</p>
           </div>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">Streamlit</span>
-            <span class="tag">Gemini Vision AI</span>
-            <span class="tag">SQLite</span>
+          <div class="card-bottom">
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Gemini Vision AI</span>
+              <span class="tag">SQLite</span>
+            </div>
+            <div class="card-actions">
+              <a class="btn-card" href="https://github.com/maiyashchauhan/SnapDiet" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+              <a class="btn-card primary" href="https://github.com/maiyashchauhan/SnapDiet#readme" target="_blank" rel="noreferrer">Project Details ↗</a>
+            </div>
           </div>
-        </a>
+        </div>
 
-        <a class="card" href="https://github.com/maiyashchauhan/dce-certihub" target="_blank" rel="noreferrer">
-          <div>
+        <div class="card project-card">
+          <div class="card-top">
+            <span class="card-badge">Full-Stack • Credentialing</span>
             <h3>CertiHub</h3>
-            <p class="card-subtitle">Campus Certificate Generation & Live QR Verification</p>
-            <p class="card-desc">Full-stack credentialing system with live preview studio, 5 A4 landscape templates, batch generation from Excel/CSV, vector PDF export, and public QR verification.</p>
+            <p class="card-subtitle">Campus Certificate Generation &amp; Live QR Verification</p>
+            <p class="card-desc">Full-stack credentialing system with real-time studio preview, 5 professional A4 landscape templates, batch generation from Excel/CSV, vector PDF export, and public QR verification.</p>
           </div>
-          <div class="tags">
-            <span class="tag">React 19</span>
-            <span class="tag">Tailwind CSS</span>
-            <span class="tag">Express</span>
-            <span class="tag">QR Verification</span>
+          <div class="card-bottom">
+            <div class="tags">
+              <span class="tag">React 19</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Express</span>
+              <span class="tag">QR Verification</span>
+            </div>
+            <div class="card-actions">
+              <a class="btn-card" href="https://github.com/maiyashchauhan/dce-certihub" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+              <a class="btn-card primary" href="https://github.com/maiyashchauhan/dce-certihub#readme" target="_blank" rel="noreferrer">Project Details ↗</a>
+            </div>
           </div>
-        </a>
+        </div>
       </div>
       <div class="center">
-        <a class="btn" href="/projects.html">See all projects</a>
+        <a class="btn" href="/projects.html">Explore All Projects Details</a>
       </div>
     </section>
   </main>

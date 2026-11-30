@@ -9,9 +9,14 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="/" title="Yash Chauhan"><img src="assets/profile.webp" alt="Yash Chauhan"></a>
-      <nav>
+    <div class="container nav-container">
+      <a class="brand" href="/index.html" title="Yash Chauhan"><img src="assets/profile.webp" alt="Yash Chauhan"></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
         <a href="/index.html">Home</a>
         <a href="/projects.html">Projects</a>
         <a href="/about.html">About</a>
@@ -21,31 +26,31 @@
   </header>
 
   <main class="container">
-    <h1>Contact</h1>
-    <p>Reach out via email or connect on social platforms.</p>
+    <h1>Contact &amp; Connect</h1>
+    <p class="section-subhead">Feel free to reach out directly via email, phone, or professional platforms.</p>
     <div class="contact-grid">
-      <div class="card">
-        <h3>Email</h3>
+      <div class="contact-card">
+        <h3>✉️ Email</h3>
         <p><a href="mailto:cyashwow@gmail.com">cyashwow@gmail.com</a></p>
       </div>
-      <div class="card">
-        <h3>Phone</h3>
+      <div class="contact-card">
+        <h3>📞 Phone</h3>
         <p><a href="tel:+918505997522">+91 8505997522</a></p>
       </div>
-      <a class="card" href="https://www.linkedin.com/in/yash-chauhan-01aa91365?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer">
-        <h3>LinkedIn</h3>
+      <a class="contact-card" href="https://www.linkedin.com/in/yash-chauhan-01aa91365" target="_blank" rel="noreferrer">
+        <h3>💼 LinkedIn</h3>
         <p>Connect professionally</p>
       </a>
-      <a class="card" href="https://github.com/maiyashchauhan" target="_blank" rel="noreferrer">
-        <h3>GitHub</h3>
-        <p>Browse my code</p>
+      <a class="contact-card" href="https://github.com/maiyashchauhan" target="_blank" rel="noreferrer">
+        <h3>💻 GitHub</h3>
+        <p>Explore my repositories</p>
       </a>
-      <a class="card" href="https://x.com/maiyashchauhan?t=0v5bc9ZHIDfpamhLMGIFfQ&s=09" target="_blank" rel="noreferrer">
-        <h3>X (Twitter)</h3>
+      <a class="contact-card" href="https://x.com/maiyashchauhan" target="_blank" rel="noreferrer">
+        <h3>𝕏 X (Twitter)</h3>
         <p>Follow updates @maiyashchauhan</p>
       </a>
-      <a class="card" href="https://t.me/maiyashchauhan" target="_blank" rel="noreferrer">
-        <h3>Telegram</h3>
+      <a class="contact-card" href="https://t.me/maiyashchauhan" target="_blank" rel="noreferrer">
+        <h3>✈️ Telegram</h3>
         <p>Direct message @maiyashchauhan</p>
       </a>
     </div>

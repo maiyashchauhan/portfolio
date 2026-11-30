@@ -9,9 +9,14 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="/" title="Yash Chauhan"><img src="assets/profile.webp" alt="Yash Chauhan"></a>
-      <nav>
+    <div class="container nav-container">
+      <a class="brand" href="/index.html" title="Yash Chauhan"><img src="assets/profile.webp" alt="Yash Chauhan"></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
         <a href="/index.html">Home</a>
         <a href="/projects.html">Projects</a>
         <a href="/about.html" class="active">About</a>
@@ -65,6 +70,14 @@
         <li>Python for Beginners</li>
         <li>C Programming Basics</li>
         <li>Introduction to HTML</li>
+      </ul>
+
+      <h2 style="margin-top: 32px; font-size: 22px;">Current Learning Goals</h2>
+      <ul class="bullets">
+        <li><strong>Agentic AI Architectures:</strong> Building autonomous multi-agent pipelines with tool execution, structured output validation, and hybrid RAG.</li>
+        <li><strong>Modern Full-Stack Engineering:</strong> Mastering Next.js 15 App Router, React 19 Server Components, and real-time state synchronization.</li>
+        <li><strong>Distributed Systems & Cloud DevOps:</strong> Deepening expertise in Docker containerization, Kubernetes cluster orchestration, and automated CI/CD deployments.</li>
+        <li><strong>Vector Databases & Embeddings:</strong> Exploring large-scale semantic vector indexing with pgvector and high-dimensional vector search.</li>
       </ul>
     </div>
   </main>
