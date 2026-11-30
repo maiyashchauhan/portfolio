@@ -4,7 +4,15 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Deployment](https://img.shields.io/badge/Vercel-Live%20Website-black?logo=vercel)](https://portfolio-dusky-kappa-h10okchish.vercel.app)
 
-> 🚀 **Live Website:** [portfolio-dusky-kappa-h10okchish.vercel.app](https://portfolio-dusky-kappa-h10okchish.vercel.app)
+---
+
+## 🌐 Live Website
+
+### 🔗 **[https://portfolio-dusky-kappa-h10okchish.vercel.app](https://portfolio-dusky-kappa-h10okchish.vercel.app)**
+
+> ✨ **Explore the live portfolio** deployed on Vercel showcasing **Gro-Hit**, **SnapDiet**, and **CertiHub**.
+
+---
 
 Welcome to the source repository for my personal developer portfolio website. This portfolio showcases my background as a **Full-Stack & Python Developer**, featuring my flagship projects in AI-driven applications, full-stack systems, and modern web platforms.
 
